@@ -1,4 +1,4 @@
-# City Call Center Analysis 📞
+# City Call Center Analysis
 
 An analysis of one year of calls to a municipal call center (מוקד עירוני), built with Python, Pandas and Matplotlib.
 
