@@ -108,4 +108,4 @@ Then run any of the other scripts the same way.
 
 ## About Me
 
-I'm **Meital**, a digital operations consultant (MS SYSTEM) who builds management systems for businesses and local councils, and manages a municipal command center (חמ"ל). I'm currently studying Python, Data Analysis and AI. This project comes from questions I deal with in my real work.
+I'm **Meital**. I manage a municipal security operations center (חמ"ל) and build management systems for businesses and local councils. I have a background in criminology and law enforcement. I'm currently studying Python, Data Analysis and AI. This project comes from questions I deal with in my real work.
